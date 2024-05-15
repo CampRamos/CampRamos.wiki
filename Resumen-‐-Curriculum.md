@@ -2,8 +2,8 @@
 jesus.ramos.rguez@gmail.com
 
 **Guadalajara, Jalisco**
->[!NOTE]
-Aun me encuentro trabajando en la UP
+>[!IMPORTANT]
+Considero importante menicionar que aun me encuentro trabajando en la Universidad Panamericana
 
 ## Educación
 
@@ -34,6 +34,9 @@ Aun me encuentro trabajando en la UP
 ### Idiomas
 - Ingles Intermedio.
 ### Computación
+>[!WARNING]
+Me encuentro en continuo aprendizaje técnico.
+
 - Office Intermedio
 - Linux Intermedio (ubuntu)
 - Windows cualquier versión 
