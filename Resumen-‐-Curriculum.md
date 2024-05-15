@@ -1,4 +1,5 @@
-# Educación
+# José de Jesús Ramos Rodríguez
+## Educación
 
 **Universidad Panamericana** _Especialidad de Antropología y Ética_ _**2019-2020**_.
 
@@ -6,7 +7,7 @@
 
 **Tecnológico Especializado en informática** _Computación administrativa_  _**2002-2004**_.
 
-# Experiencia Profesional
+## Experiencia Profesional
 
 **Universidad Panamericana** 2025 **Ingeniero Junior** _Desarrollo y mantenimiento de sitios institucionales del campus de Guadalajara, instalación y mantenimiento de servidores en la infraestructura del campus, Análisis y solución de procesos administrativos del campus._ 
 
@@ -23,11 +24,11 @@
 **Soluciones Tecnológicas** Primavera 2009 _Implementación de un programa para el control de calidad para productos electrónicos que producen_ **Prácticas Profesionales.**
 
  
-# Habilidades
+## Habilidades
  
-## Idiomas
+### Idiomas
 - Ingles Intermedio.
-## Computación
+### Computación
 - Office Intermedio
 - Linux Intermedio (ubuntu)
 - Windows cualquier versión 
@@ -42,7 +43,7 @@
 - Análisis de comportamiento y funcionalidad
 - Software open source mantis para la administración.
 - Manejo de bases de datos en Mysql Intermedio, Sql Intermedio.
-## Personal
+### Personal
 - Autodidacta y Proactivo
 - Curioso para conocer nuevos alcances de los programas y lenguajes que manejo.
 - Dispuesto, Responsable, Honesto, Organizado y Comprometido.
