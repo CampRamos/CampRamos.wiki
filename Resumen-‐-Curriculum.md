@@ -13,7 +13,7 @@ jesus.ramos.rguez@gmail.com
 
 ## Experiencia Profesional
 
-**Universidad Panamericana** 2025 **Ingeniero Junior** _Desarrollo y mantenimiento de sitios institucionales del campus de Guadalajara, instalación y mantenimiento de servidores en la infraestructura del campus, Análisis y solución de procesos administrativos del campus._ 
+**Universidad Panamericana** 2024 **Ingeniero Junior** _Desarrollo y mantenimiento de sitios institucionales del campus de Guadalajara, instalación y mantenimiento de servidores en la infraestructura del campus, Análisis y solución de procesos administrativos del campus._ 
 
 **Nuvem Tecnología** Julio 2017 **Programador** _Desarrollo y mantenimiento de programas informáticos corporativos, además de brindar soporte en el uso de estos sistemas al cliente final._
 
@@ -26,7 +26,6 @@ jesus.ramos.rguez@gmail.com
 **Gobierno de Jalisco** Primavera 2010 _Investigación sobre el Ancho de banda como índice de crecimiento socioeconómico para mejorar la competitividad entre los estados de la república Mexicana_ **Prácticas Profesionales.**
 
 **Soluciones Tecnológicas** Primavera 2009 _Implementación de un programa para el control de calidad para productos electrónicos que producen_ **Prácticas Profesionales.**
-
  
 ## Habilidades
  
