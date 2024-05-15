@@ -1,4 +1,8 @@
 # José de Jesús Ramos Rodríguez
+jesus.ramos.rguez@gmail.com
+
+**Guadalajara, Jalisco**
+
 ## Educación
 
 **Universidad Panamericana** _Especialidad de Antropología y Ética_ _**2019-2020**_.
