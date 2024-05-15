@@ -2,6 +2,8 @@
 jesus.ramos.rguez@gmail.com
 
 **Guadalajara, Jalisco**
+>[!NOTE]
+Aun me encuentro trabajando en la UP
 
 ## Educación
 
